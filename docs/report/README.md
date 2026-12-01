@@ -1,3 +1,3 @@
 # Bericht
 
-Hier entstehen Entwurf und finale Fassung des wissenschaftlichen Projektberichts. Vorgehen, Architekturentscheidungen, Experimente, Ergebnisse und Limitationen sollen nachvollziehbar belegt werden.
+Der Berichtsentwurf zum CNN und CIFAR-10 liegt in [`cnn-cifar10.md`](cnn-cifar10.md). Abbildungen und Messwerte werden durch das dort verlinkte Trainingsskript erzeugt.
