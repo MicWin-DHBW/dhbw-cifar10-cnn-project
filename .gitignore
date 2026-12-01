@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Training artifacts and generated model files
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.weights
+*.weights.h5
+checkpoints/
+logs/
+tensorboard/
+
+# Local datasets and caches
+/data/
+.keras/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
