@@ -13,6 +13,8 @@ In diesem Gruppenprojekt untersuchen, erklären, implementieren und evaluieren w
 - Das Modell mit geeigneten Metriken und Visualisierungen evaluieren.
 - Ergebnisse, Entscheidungen und Quellen wissenschaftlich dokumentieren.
 
+Ein ausführlicher Berichtsentwurf und das zugehörige Trainingsexperiment liegen in [`docs/report/cnn-cifar10.md`](docs/report/cnn-cifar10.md) und [`src/training/run_cifar10_experiment.py`](src/training/run_cifar10_experiment.py).
+
 ## Projektstruktur
 
 ```text
